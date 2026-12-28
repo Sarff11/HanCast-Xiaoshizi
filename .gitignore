@@ -1,0 +1,15 @@
+# Local APKs, downloaded APIs, debug signing and caches
+/build/
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.jar
+*.dex
+*.class
+__pycache__/
+*.pyc
+local.properties
+.idea/
+.vscode/
