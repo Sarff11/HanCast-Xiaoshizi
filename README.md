@@ -6,7 +6,9 @@
 
 **日常使用不需要 USB、ADB、无线调试或系统无障碍服务。手机需要亮屏、解锁，且小柿子保持在投屏页。**
 
-[安装电脑插件](https://github.com/Sarff11/HanCast/tree/feature/wireless-episodes-player#player-install) · [生成 APK](#build-apk) · [安装与配对](#pairing) · [常见问题](#faq) · [关闭与卸载](#remove)
+**下载 v0.3 测试版**　[Android 模块 APK](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3/HanCast-Xiaoshizi-v0.3.apk) · [Windows 播放器插件 ZIP](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3/HanCast-Player-Plugin-v0.3.zip) · [发布说明和校验值](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/tag/v0.3)
+
+[安装电脑插件](https://github.com/Sarff11/HanCast/tree/feature/wireless-episodes-player#player-install) · [获取 APK](#build-apk) · [安装与配对](#pairing) · [常见问题](#faq) · [关闭与卸载](#remove)
 
 ## 先确认是否适用
 
@@ -24,7 +26,11 @@
 
 ## 一、获取 APK
 
-已有可信来源的 **HanCast 选集 0.3** 安装包，可直接看[安装与配对](#pairing)。GitHub 的 **Code → Download ZIP** 下载的是源码，需要先构建才能安装。仓库不包含小柿子客户端、LSPosed 框架或签名密钥。
+日常使用直接下载 [HanCast-Xiaoshizi-v0.3.apk](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3/HanCast-Xiaoshizi-v0.3.apk) 和 [配套电脑插件](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3/HanCast-Player-Plugin-v0.3.zip)，然后按[安装与配对](#pairing)操作。已经安装 0.3 且正常使用的用户无需重装。电脑 ZIP 仅含播放器插件和说明，需先安装 Windows 版 HanCast。
+
+[发布页](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/tag/v0.3)提供两份文件的 [SHA-256 校验值](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3/SHA256SUMS.txt)。本次 APK 采用本地调试签名，证书 SHA-256 为 `7c273796dbc8709ad11492524e2cfcdfc28ca8a0d1344bb4085100486f63f850`。本项目不分发小柿子客户端、LSPosed 框架或签名密钥。
+
+下面的源码构建步骤仅供需要自己编译的用户使用。GitHub 的 **Code → Download ZIP** 和发布页的 **Source code** 是源码压缩包。
 
 ### 在 Windows 上从源码构建
 
