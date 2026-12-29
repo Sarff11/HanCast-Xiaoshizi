@@ -119,7 +119,7 @@ python -X utf8 .\build.py
 
 ## 贡献者
 
-- [OpenAI Codex](https://openai.com/codex/) 核对了 [Windows 构建脚本](build.py)，补充了 Android SDK 路径设置说明。
+- [OpenAI Codex](https://github.com/codex) 核对了 [Windows 构建脚本](build.py)，补充了 Android SDK 路径设置说明。
 
 ## 源码与许可
 
