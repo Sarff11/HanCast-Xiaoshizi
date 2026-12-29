@@ -50,6 +50,8 @@ python -X utf8 .\build.py
 
 首次构建会下载并校验 Xposed API 82，也会在本机生成 `build\debug.keystore`。脚本会在输出安装包前验证签名。请在本地保存好这份调试密钥，以便以后用相同签名覆盖更新。发布源代码时不要附带密钥。不同电脑独立构建的 APK 签名通常不同。
 
+如果 Android SDK 安装在自定义位置，请将 `ANDROID_HOME` 设为 SDK 根目录。未设置时，`build.py` 默认从 `%LOCALAPPDATA%\Android\Sdk` 查找。
+
 <a id="pairing"></a>
 
 ## 二、安装与首次配对
@@ -114,6 +116,10 @@ python -X utf8 .\build.py
 3. 如需卸载，在 LSPosed 停用模块，重启小柿子，再卸载「HanCast 选集」。普通 DLNA 仍可使用。
 
 模块在小柿子前台、手机网络地址符合配置时监听本机 Wi-Fi 的 TCP 49236 端口，按允许的电脑 IPv4 地址接收请求。电脑发送剧名摘要和目标集号，手机返回剧集总数或操作结果。模块通过当前界面的剧集按钮操作，视频仍由小柿子投送。连接没有加密身份验证，请只在可信的家庭网络使用，不要把端口映射到公网。
+
+## 贡献者
+
+- [OpenAI Codex](https://openai.com/codex/) 核对了 [Windows 构建脚本](build.py)，补充了 Android SDK 路径设置说明。
 
 ## 源码与许可
 
