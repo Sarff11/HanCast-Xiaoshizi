@@ -6,7 +6,7 @@
 
 **日常使用不需要 USB、ADB、无线调试或系统无障碍服务。手机需要亮屏、解锁，且小柿子保持在投屏页。**
 
-**下载 v0.3.1 测试版**　[Windows 播放器插件 ZIP](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3.1/HanCast-Player-Plugin-v0.3.1.zip) · [可选 Android 模块 v0.3](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3.1/HanCast-Xiaoshizi-v0.3.apk) · [发布说明和校验值](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/tag/v0.3.1)
+**下载 v0.3.2 测试版**　[Windows 播放器插件 ZIP](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3.2/HanCast-Player-Plugin-v0.3.2.zip) · [可选 Android 模块 v0.3](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/download/v0.3.2/HanCast-Xiaoshizi-v0.3.apk) · [发布说明和校验值](https://github.com/Sarff11/HanCast-Xiaoshizi/releases/tag/v0.3.2)
 
 [安装电脑插件](https://github.com/Sarff11/HanCast/tree/feature/wireless-episodes-player#player-install) · [获取 APK](#build-apk) · [安装与配对](#pairing) · [常见问题](#faq) · [关闭与卸载](#remove)
 
@@ -89,7 +89,7 @@ python -X utf8 .\build.py
 
 打开 HanCast，用小柿子投一集，保持投屏页在前台，接下来可直接在电脑选集。点击进度条下方的「选集」或按 **F7** 打开菜单，**F8** 切换自动连播，**Shift + F7** 和 **Shift + F8** 分别切换上一集和下一集。播放设置还可以单独设置片头、片尾长度和长按方向键的临时倍速。
 
-电脑插件 v0.3.1 支持点按 **← 快进 5 秒**、点按 **→ 后退 5 秒**。按住任一方向键满 0.3 秒临时加速，松开恢复原速。菜单打开时方向键只用于导航。
+电脑插件 v0.3.2 支持点按 **← 后退 5 秒**、点按 **→ 快进 5 秒**。按住 **←** 满 0.3 秒按倍率重复后退，按住 **→** 满 0.3 秒按倍率重复前进，松开立即停止。菜单打开时方向键只用于导航。
 
 例如手机显示「更新至第 07 集」，电脑应显示 01 到 07，当前集会高亮。模块根据总数生成连续编号，每次切集都需小柿子响应。未更新内容、缺集、花絮、需要额外授权的剧集以及不同版本的界面可能影响选集。
 
