@@ -102,10 +102,11 @@ final class EpisodeService {
         boolean show,casting,exit,episodes,sheet,invalid;
         AccessibilityNodeInfo more,scroll;
         TreeMap<Integer,AccessibilityNodeInfo> rows=new TreeMap<>();
-        boolean valid() {
-            return !invalid && show && casting && exit && episodes && !sheet &&
+        boolean countable() {
+            return !invalid && show && episodes && !sheet &&
                     total>0 && total<=1000 && !rows.isEmpty() && rows.lastKey()<=total;
         }
+        boolean valid() { return countable() && casting && exit; }
         void collect(AccessibilityNodeInfo node,String series,int depth) {
             if (node==null || !TARGET.contentEquals(String.valueOf(node.getPackageName()))) return;
             if (++visited>600 || depth>48) {invalid=true;return;}
@@ -164,9 +165,12 @@ final class EpisodeService {
     }
     private int runRequest(Wire cmd,int id) {
         Page p=page(cmd.series,id);
-        if (p==null || !p.valid() || cmd.target>p.total) return 0;
+        // 允许在普通剧集页读取总集数，让电脑先显示选集菜单。
+        // 真正点击剧集仍要求小柿子处于投屏页，避免误触本地播放页面。
+        if (p==null || !p.countable() || cmd.target>p.total) return 0;
         int count=p.total;
         if (cmd.target==0) return count;
+        if (!p.valid()) return 0;
         if (p.rows.containsKey(cmd.target)) return click(p.rows.get(cmd.target),id)?count:0;
         if (!click(p.more,id)) return 0;
         int previous=-1;
